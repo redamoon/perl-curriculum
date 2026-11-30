@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# CPAN のローカルインストールと Perl のビルド出力
+/local/
+blib/
+_build/
+MYMETA.json
+MYMETA.yml
+pm_to_blib
