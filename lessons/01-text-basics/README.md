@@ -42,4 +42,4 @@ perl lessons/01-text-basics/examples/count-text.pl < samples/multiline.txt
 - [ ] 文字数とバイト数の違いを説明できた。
 - [ ] 自分のカウンターを `app/bin/text-checker.pl` に置いた。
 
-[練習課題](exercises.md) · [カリキュラム全体](../../docs/curriculum.md)
+[練習課題](exercises.md) · [Perlの基本構文と使いどころ](../../docs/perl-basics.md) · [カリキュラム全体](../../docs/curriculum.md)

@@ -17,3 +17,5 @@ perl lessons/01-text-basics/examples/count-text.pl < samples/multiline.txt
 ## 学習の進め方
 
 [カリキュラム全体](docs/curriculum.md)には工程0〜7の目標・実習・完了条件があります。短い例で仕組みを試し、課題で書いた機能を [app/](app/README.md) に追加します。試した入力や気づきは [学習記録](notes/learning-log.md)に残します。
+
+[Perlの基本構文と使いどころ](docs/perl-basics.md)では、集計・検索・置換・保存で使う構文を実行例と一緒に確認できます。
