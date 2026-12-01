@@ -56,14 +56,14 @@ perl "$(brew --prefix cpanminus)/bin/cpanm" \
 新しいターミナルを開いたら、リポジトリのルートに移動してから次を実行します。
 
 ```sh
-export PATH="$(brew --prefix perl)/bin:$(brew --prefix tcl-tk)/bin:$PATH"
-export PERL5LIB="$PWD/local/lib/perl5"
-perl -MTcl -MTkx -e 'print "Tcl $Tcl::VERSION, Tkx $Tkx::VERSION\n"'
+export PATH="$(brew --prefix perl)/bin:$PATH"
 perl lessons/00-setup/examples/gui-check.pl
 ```
 
-ウィンドウが開き、ターミナルに `Tk … (aqua)` と表示されます。[工程0](../lessons/00-setup/README.md)に沿って日本語入力とボタンを試します。
+スクリプトは起動時にリポジトリの `local/lib/perl5` からモジュールを探します。ウィンドウが開き、ターミナルに `Tk … (aqua)` と表示されます。[工程0](../lessons/00-setup/README.md)に沿って日本語入力とボタンを試します。
 
-`Can't locate Tkx.pm` が出た場合は、現在地と `PERL5LIB` を確認します。モジュールのビルドに失敗した場合は、`command -v perl tclsh` で両方がHomebrewのパスにあることを確認してから、工程3のインストールを再実行します。Homebrewの更新後にTclモジュールの読み込みでエラーが出た場合は、新しいPerlでモジュールをビルドし直します。
+`Can't locate Tkx.pm` が出た場合は、`local/lib/perl5/Tkx.pm` があるか確認します。ファイルがなければ、リポジトリのルートで手順3のインストールを実行します。モジュールのビルドに失敗した場合は、`command -v perl tclsh` で両方がHomebrewのパスにあることを確認してから再実行します。
+
+`loadable library and perl binaries are mismatched` が出た場合は、`command -v perl` でHomebrew版のPerlが選ばれているか確認します。HomebrewでPerlを更新した直後なら、新しいPerlでTclモジュールをビルドし直します。
 
 初期セットアップではApple Silicon、macOS 26.6.2、Perl 5.44.0、Tcl/Tk 9.1.0、Tclモジュール1.53、Tkx 1.10で、ウィンドウ表示と日本語の受け渡しを確認しました。

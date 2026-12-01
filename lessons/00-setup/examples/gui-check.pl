@@ -1,6 +1,9 @@
 use strict;
 use warnings;
 use utf8;
+
+use FindBin qw($Bin);
+use lib "$Bin/../../../local/lib/perl5";
 use Tkx;
 
 printf "Tk %s (%s)\n", Tkx::package_require('Tk'), Tkx::tk_windowingsystem();
